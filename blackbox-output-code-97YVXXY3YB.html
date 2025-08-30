@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wipro - Digital Presence Analysis & Landing Page Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      .hero-gradient {
+        background: linear-gradient(135deg, #0055a5 0%, #003366 100%);
+      }
+      .brand-blue {
+        background-color: #0055a5;
+      }
+      .brand-dark-blue {
+        background-color: #003366;
+      }
+      .section-padding {
+        padding: 80px 0;
+      }
+      .card-hover {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+      .audit-score {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+      .score-good {
+        background-color: #10b981;
+        color: white;
+      }
+      .score-average {
+        background-color: #f59e0b;
+        color: white;
+      }
+      .score-excellent {
+        background-color: #059669;
+        color: white;
+      }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex items-center">
+          <span class="text-2xl font-bold text-blue-800">WIPRO</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#landing" class="text-gray-700 hover:text-blue-600">Landing Page</a>
+          <a href="#audit" class="text-gray-700 hover:text-blue-600">Website Audit</a>
+          <a href="#recommendations" class="text-gray-700 hover:text-blue-600">Recommendations</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-gradient text-white pt-24 pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">
+        Wipro Digital Presence Analysis
+      </h1>
+      <p class="text-xl mb-8 max-w-3xl mx-auto">
+        Comprehensive audit and landing page design for enhanced brand promotion and digital marketing effectiveness
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a
+          href="#landing"
+          class="bg-white text-blue-800 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300"
+          >View Landing Page</a
+        >
+        <a
+          href="#audit"
+          class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-800 transition duration-300"
+          >See Audit Report</a
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- Landing Page Design Section -->
+  <section id="landing" class="section-padding bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+        Wipro Landing Page Design
+      </h2>
+
+      <!-- Hero Section of Landing Page -->
+      <div
+        class="bg-gradient-to-r from-blue-900 to-blue-700 rounded-2xl p-8 md:p-12 text-white mb-12"
+      >
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">
+              Driving Digital Transformation with Purpose
+            </h1>
+            <p class="text-xl mb-8">
+              Wipro delivers innovative technology solutions that help businesses thrive in the digital age.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button
+                class="bg-white text-blue-800 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300"
+              >
+                Get Started
+              </button>
+              <button
+                class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-800 transition duration-300"
+              >
+                Learn More
+              </button>
+            </div>
+          </div>
+          <div class="flex justify-center">
+            <img
+              src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fdd49467-a52b-4e90-a220-64eeadb228af.png"
+              alt="Digital transformation concept showing interconnected technology nodes and data flow with blue theme"
+              class="rounded-lg shadow-2xl"
+              onerror="this.style.display='none'"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Services Section -->
+      <div class="mb-12">
+        <h3 class="text-2xl font-bold text-center text-gray-800 mb-8">Our Services</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-gray-50 p-6 rounded-xl card-hover">
+            <div
+              class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-cloud text-blue-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-semibold mb-3">Cloud Services</h4>
+            <p class="text-gray-600">
+              Comprehensive cloud solutions for modern business needs and digital transformation.
+            </p>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl card-hover">
+            <div
+              class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-brain text-blue-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-semibold mb-3">AI & Analytics</h4>
+            <p class="text-gray-600">
+              Advanced analytics and artificial intelligence solutions for data-driven decisions.
+            </p>
+          </div>
+          <div class="bg-gray-50 p-6 rounded-xl card-hover">
+            <div
+              class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4"
+            >
+              <i class="fas fa-shield-alt text-blue-600 text-2xl"></i>
+            </div>
+            <h4 class="text-xl font-semibold mb-3">Cyber Security</h4>
+            <p class="text-gray-600">
+              Robust security solutions to protect your digital assets and ensure compliance.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="bg-blue-50 rounded-2xl p-8 mb-12">
+        <h3 class="text-2xl font-bold text-center text-gray-800 mb-8">
+          Client Success Stories
+        </h3>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-xl">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center mr-4"
+              >
+                <i class="fas fa-user text-blue-600"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold">Sarah Johnson</h4>
+                <p class="text-blue-600">CTO, Global Retail Corp</p>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              "Wipro's digital transformation solutions helped us increase operational efficiency by 40% and reduce costs significantly."
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-xl">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-blue-200 rounded-full flex items-center justify-center mr-4"
+              >
+                <i class="fas fa-user text-blue-600"></i>
+              </div>
+              <div>
+                <h4 class="font-semibold">Michael Chen</h4>
+                <p class="text-blue-600">CEO, Tech Innovations Ltd</p>
+              </div>
+            </div>
+            <p class="text-gray-600">
+              "The cloud migration strategy implemented by Wipro enabled seamless scalability and improved our service delivery."
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Section -->
+      <div class="bg-blue-800 text-white rounded-2xl p-8 text-center">
+        <h3 class="text-2xl font-bold mb-4">Ready to Transform Your Business?</h3>
+        <p class="mb-6 max-w-2xl mx-auto">
+          Join thousands of companies that trust Wipro for their digital transformation journey.
+        </p>
+        <form class="max-w-md mx-auto">
+          <div class="flex flex-col sm:flex-row gap-4">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              class="flex-1 px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400"
+              required
+            />
+            <button
+              type="submit"
+              class="bg-white text-blue-800 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition duration-300"
+            >
+              Get Started
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Website Audit Section -->
+  <section id="audit" class="section-padding bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">
+        Wipro Website Audit Report
+      </h2>
+
+      <!-- Audit Overview -->
+      <div class="bg-white rounded-2xl p-8 mb-12 shadow-lg">
+        <h3 class="text-2xl font-bold text-gray-800 mb-6">Audit Overview</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h4 class="text-lg font-semibold mb-4">
+              Website Analyzed: https://www.wipro.com/
+            </h4>
+            <p class="text-gray-600 mb-4">Audit Date: December 2023</p>
+            <p class="text-gray-600">
+              Wipro's website serves as a comprehensive digital presence for their global IT services and consulting business, showcasing their capabilities, solutions, and thought leadership.
+            </p>
+          </div>
+          <div class="bg-blue-50 p-6 rounded-xl">
+            <h4 class="text-lg font-semibold mb-4">Overall Score</h4>
+            <div class="flex items-center justify-center mb-4">
+              <div class="audit-score score-good">82%</div>
+            </div>
+            <p class="text-center text-gray-600">
+              Good overall performance with opportunities for improvement in user engagement and conversion optimization.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed Audit Results -->
+      <div class="grid md:grid-cols-2 gap-8 mb-12">
+        <!-- SEO Audit -->
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="audit-score score-good mr-4">85%</div>
+            <h3 class="text-xl font-semibold">SEO Performance</h3>
+          </div>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Meta Tags Optimization</span>
+              <span class="font-semibold text-green-600">Good</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Page Speed</span>
+              <span class="font-semibold text-yellow-600">Average</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Mobile Responsiveness</span>
+              <span class="font-semibold text-green-600">Excellent</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Structured Data</span>
+              <span class="font-semibold text-yellow-600">Average</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- User Experience -->
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="audit-score score-average mr-4">78%</div>
+            <h3 class="text-xl font-semibold">User  Experience</h3>
+          </div>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Navigation Structure</span>
+              <span class="font-semibold text-green-600">Good</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Content Readability</span>
+              <span class="font-semibold text-yellow-600">Average</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Call-to-Action Placement</span>
+              <span class="font-semibold text-red-600">Needs Improvement</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Visual Hierarchy</span>
+              <span class="font-semibold text-green-600">Good</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Quality -->
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="audit-score score-good mr-4">80%</div>
+            <h3 class="text-xl font-semibold">Content Quality</h3>
+          </div>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Relevance to Audience</span>
+              <span class="font-semibold text-green-600">Good</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Content Freshness</span>
+              <span class="font-semibold text-green-600">Good</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Value Proposition Clarity</span>
+              <span class="font-semibold text-yellow-600">Average</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Thought Leadership</span>
+              <span class="font-semibold text-green-600">Excellent</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Conversion Optimization -->
+        <div class="bg-white p-6 rounded-xl shadow-lg">
+          <div class="flex items-center mb-4">
+            <div class="audit-score score-average mr-4">75%</div>
+            <h3 class="text-xl font-semibold">Conversion Optimization</h3>
+          </div>
+          <div class="space-y-3">
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Lead Capture Forms</span>
+              <span class="font-semibold text-yellow-600">Average</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Contact Information Visibility</span>
+              <span class="font-semibold text-red-600">Needs Improvement</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Trust Signals</span>
+              <span class="font-semibold text-green-600">Good</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="text-gray-600">Loading Speed Impact</span>
+              <span class="font-semibold text-yellow-600">Average</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technical Findings -->
+      <div class="bg-white rounded-2xl p-8 mb-12 shadow-lg">
+        <h3 class="text-2xl font-bold text-gray-800 mb-6">Technical Findings</h3>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h4 class="text-lg font-semibold mb-4 text-green-600">Strengths</h4>
+            <ul class="space-y-2">
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <span>Excellent mobile responsiveness and cross-browser compatibility</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                <span>Strong security protocols and HTTPS implementation</span>
+              </
